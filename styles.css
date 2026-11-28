@@ -860,3 +860,21 @@ textarea{min-height:150px;resize:vertical}
 .bp-cta .actions{position:relative}
 @media (max-width:900px){.bl-feat{grid-template-columns:minmax(0,1fr)}.bl-feat .bl-post-img{min-height:0;aspect-ratio:16/9}.bl-grid,.bl-grid-2,.bl-list-sec .bl-grid{grid-template-columns:minmax(0,1fr)}.bp-cta{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.bp-hero img{border-radius:22px}.bp-body p,.bp-body li{font-size:1.07rem}}
+
+/* Home consulting: reasons and steps */
+.hc-why{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.hc-why li{padding:.45rem 1rem;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);font-size:.92rem;font-weight:500}
+.hc-steps{list-style:none;display:grid;gap:.9rem;margin:1.4rem 0 2rem;padding:1.4rem 0 0;border-top:1px solid var(--line)}
+.hc-steps li{display:flex;gap:1rem;align-items:flex-start}
+.hc-steps b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:.9rem}
+.hc-steps li:nth-child(2) b{background:var(--sand)}
+.hc-steps li:nth-child(3) b{background:#9fdde0;color:var(--ink)}
+.hc-steps strong{display:block;font-weight:600;line-height:1.3}
+.hc-steps span{font-size:.98rem;color:rgba(31,31,31,.7);line-height:1.45}
+.cs-reasons li:nth-child(4) i{background:var(--mist)}
+.cs-reasons li:nth-child(5) i{background:var(--sand)}
+.cs-reasons li:nth-child(6) i{background:var(--paper)}
+.cs-regions-in .btn-mist{margin-top:1.75rem}
+@media(max-width:560px){.cs-reasons li{padding:1.1rem 1.15rem;gap:.9rem}.cs-reasons b{font-size:1.1rem}}
+.hc-steps strong{color:var(--ink)}
+@media (max-width:900px){.cs-price{position:relative;top:auto}}
