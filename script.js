@@ -366,13 +366,17 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   whenVisible(ide, () => { if (!running) { running = true; play(); } }, () => { if (running) { running = false; token++; } });
 })();
 
-// Phones: load the Vimeo players only when the section comes near the screen
+// Phones: load the videos when the section comes near the screen, play them only while visible
 (() => {
   const phones = document.querySelector('#phones');
   if (!phones) return;
-  const load = () => phones.querySelectorAll('iframe[data-src]').forEach((f) => { f.src = f.dataset.src; f.removeAttribute('data-src'); });
-  if ('IntersectionObserver' in window) new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { load(); o.disconnect(); } }, { rootMargin: '300px' }).observe(phones);
-  else load();
+  const vids = [...phones.querySelectorAll('video[data-src]')];
+  const load = () => vids.forEach((v) => { if (v.dataset.src) { v.src = v.dataset.src; v.removeAttribute('data-src'); } });
+  const play = () => { if (reduceMotion) return; vids.forEach((v) => { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); }); };
+  const pause = () => vids.forEach((v) => v.pause());
+  if (!('IntersectionObserver' in window)) { load(); play(); return; }
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { load(); o.disconnect(); } }, { rootMargin: '600px' }).observe(phones);
+  new IntersectionObserver((es) => { if (es[0].isIntersecting) { load(); play(); } else pause(); }, { rootMargin: '100px' }).observe(phones);
 })();
 
 // Technical writing carousel
