@@ -44,5 +44,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/pacificheron",
+      "destination": "/companies",
+      "permanent": true
+    }
   ]
 }
