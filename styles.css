@@ -915,3 +915,19 @@ a.svc{display:block;text-decoration:none;color:inherit}
   .nav-mega .dd-col{margin-bottom:.35rem}
   .nav-mega .dd-h{padding:.5rem .9rem .2rem}
 }
+
+/* Language menu */
+.lang-pick{position:relative;display:inline-flex;align-items:center;gap:.35rem;color:var(--ink)}
+.lang-pick svg{position:absolute;left:.6rem;pointer-events:none;opacity:.75}
+.lang-pick select{appearance:none;-webkit-appearance:none;font:inherit;font-size:.92rem;color:inherit;background:transparent;border:1px solid rgba(0,0,0,.15);border-radius:999px;padding:.45rem 1.7rem .45rem 1.95rem;cursor:pointer;width:7.6rem;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23333' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .65rem center;background-size:10px}
+.lang-pick select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* hide Google Translate's own bar and tooltips */
+.goog-te-banner-frame,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd,.VIpgJd-ZVi9od-aZ2wEe-wOHMyf{display:none!important}
+body{top:0!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+font{background:none!important;box-shadow:none!important}
+.is-rtl body{text-align:right}
+@media (max-width:900px){.nav-links .lang-pick{margin:.6rem .9rem}.lang-pick select{width:100%}}
+@media (min-width:901px){.nav-links>a{white-space:nowrap}}
+@media (min-width:901px) and (max-width:1240px){.lang-pick select{width:3.1rem;padding-right:0;color:transparent;background-image:none}.lang-pick svg{left:50%;transform:translateX(-50%);opacity:.9}.lang-pick select option{color:#1f1f1f}}
+@media (min-width:901px) and (max-width:1240px){.nav-links{gap:0}.nav-links a{padding:.5rem .55rem;font-size:.97rem}.nav-links .btn{padding:.6rem 1rem}.nav-dd .dd-btn{margin-left:-.35rem}}
