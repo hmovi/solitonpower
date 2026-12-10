@@ -883,3 +883,31 @@ textarea{min-height:150px;resize:vertical}
 /* Blog: photo credit under the cover image */
 .bp-hero figcaption{margin-top:.6rem;font-size:.85rem;color:rgba(31,31,31,.6)}
 .bp-hero figcaption a{color:inherit;text-underline-offset:2px}
+
+/* ---------- Services mega menu + pages ---------- */
+.nav{position:relative}
+.nav-mega{position:static}
+.nav-mega .dd-menu{left:0;right:0;width:auto;top:calc(100% - 4px);grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem 1.2rem;padding:1.2rem 1.4rem 1rem;border-radius:26px}
+.dd-col{display:flex;flex-direction:column;gap:2px;align-content:start}
+.dd-h{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--sand-deep);padding:.3rem .9rem .35rem}
+.nav-links .nav-mega .dd-menu a{padding:.42rem .9rem;font-size:.97rem;border-radius:12px;font-weight:500}
+.nav-links .nav-mega .dd-menu .dd-all{grid-column:1/-1;margin-top:.2rem;padding-top:.8rem;border-top:1px solid var(--line);border-radius:0 0 14px 14px;font-weight:600;color:var(--sand-deep)}
+a.svc{display:block;text-decoration:none;color:inherit}
+.svc-go{display:inline-block;margin-top:1rem;font-weight:600;color:var(--sand-deep)}
+.cat-sec{padding-top:clamp(1.5rem,4vw,3rem)}
+.does{list-style:none;padding:0;display:grid;gap:.7rem;margin-top:1.25rem}
+.does li{position:relative;padding-left:1.6rem}
+.does li::before{content:"";position:absolute;left:0;top:.62em;width:.7rem;height:.7rem;background:var(--sand-deep)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.25rem}
+.steps li{border-radius:28px;padding:1.6rem;background:var(--mist)}
+.steps li:nth-child(2){background:var(--sand)}
+.steps li:nth-child(3){background:var(--ink);color:var(--paper)}
+.steps b{display:block;margin:.9rem 0 .4rem;font-size:1.3rem}
+.steps p{opacity:.85}
+.step-n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--ink);font-weight:700}
+.legal-note{font-size:.92rem;opacity:.68;max-width:46rem;margin-top:1.75rem}
+@media (max-width:900px){
+  .steps{grid-template-columns:1fr}
+  .nav-mega .dd-menu{grid-template-columns:1fr;padding:0 0 .5rem .5rem;border-radius:0;gap:.2rem}
+  .nav-links .nav-mega .dd-menu .dd-all{padding-top:.55rem}
+}
