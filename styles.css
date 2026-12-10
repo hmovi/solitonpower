@@ -910,4 +910,8 @@ a.svc{display:block;text-decoration:none;color:inherit}
   .steps{grid-template-columns:1fr}
   .nav-mega .dd-menu{grid-template-columns:1fr;padding:0 0 .5rem .5rem;border-radius:0;gap:.2rem}
   .nav-links .nav-mega .dd-menu .dd-all{padding-top:.55rem}
+  .nav-links{max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .nav-links .nav-mega .dd-menu a{padding:.4rem .9rem;font-size:.98rem}
+  .nav-mega .dd-col{margin-bottom:.35rem}
+  .nav-mega .dd-h{padding:.5rem .9rem .2rem}
 }
