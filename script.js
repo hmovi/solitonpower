@@ -58,7 +58,6 @@ const progress = document.createElement('div');
 progress.className = 'progress';
 progress.setAttribute('aria-hidden', 'true');
 document.body.appendChild(progress);
-const banner = document.querySelector('.banner img');
 let ticking = false;
 function onScrollFx() {
   if (ticking) return;
@@ -66,7 +65,6 @@ function onScrollFx() {
   requestAnimationFrame(() => {
     const max = document.documentElement.scrollHeight - innerHeight;
     progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
-    if (banner && !reduceMotion && scrollY < innerHeight * 1.5) banner.style.translate = `0 ${scrollY * 0.12}px`;
     lightStatement();
     ticking = false;
   });
