@@ -474,3 +474,31 @@ document.querySelectorAll('.nav-dd').forEach((dd) => {
   s.async = true;
   document.body.appendChild(s);
 })();
+
+// Home: tabs for the work examples
+(() => {
+  const tabs = [...document.querySelectorAll('.work-tabs [role="tab"]')];
+  if (!tabs.length) return;
+  const show = (tab) => tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', (e) => {
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      show(next); next.focus();
+    });
+  });
+  const fromHash = () => {
+    const tab = tabs.find((t) => '#' + t.getAttribute('aria-controls') === location.hash);
+    if (tab) { show(tab); document.getElementById('work').scrollIntoView(); }
+  };
+  show(tabs[0]);
+  addEventListener('hashchange', fromHash);
+  fromHash();
+})();
