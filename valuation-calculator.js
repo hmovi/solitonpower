@@ -202,9 +202,10 @@
       return '<tr><td>' + o.name + '</td><td>' + x(o.sde) + '</td><td>' + x(o.rev) + '</td><td>' + (o.dam ? x(o.dam) + ' <small>' + o.damName + '</small>' : '<small>not meaningful</small>') + '</td></tr>';
     }).join('');
   }
-  function setCurrency() {
-    var c = document.querySelector('.vc-panel:not([hidden]) .vc-country') || byId('b-country');
-    CUR = c && c.value === 'CA' ? 'C$' : 'US$';
+  function setCurrency(code) {
+    if (code) CUR = code === 'CAD' ? 'C$' : 'US$';
+    var c = CUR === 'C$' ? 'CAD' : 'USD';
+    document.querySelectorAll('.vc-cur-toggle button').forEach(function (b) { var on = b.getAttribute('data-cur') === c; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
     document.querySelectorAll('.vc-cur').forEach(function (s) { s.textContent = CUR; });
   }
   function formatInput(el) {
@@ -227,16 +228,18 @@
           if (k === 'sector' || k === 'country' || !t2.value) t2.value = f.value;
         });
         var cc = byId(to + 'country'); if (cc) cc.dispatchEvent(new Event('change', { bubbles: true }));
-        setCurrency(); basic(); advanced();
+        basic(); advanced();
       });
     });
     var root = byId('vc');
-    root.addEventListener('input', function (e) { if (e.target.matches('.vc-num')) { var p = e.target.selectionStart, len = e.target.value.length; formatInput(e.target); var d = e.target.value.length - len; try { e.target.setSelectionRange(p + d, p + d); } catch (_) {} } setCurrency(); basic(); advanced(); });
+    root.addEventListener('input', function (e) { if (e.target.matches('.vc-num')) { var p = e.target.selectionStart, len = e.target.value.length; formatInput(e.target); var d = e.target.value.length - len; try { e.target.setSelectionRange(p + d, p + d); } catch (_) {} } basic(); advanced(); });
+    document.querySelectorAll('.vc-cur-toggle button').forEach(function (b) { b.addEventListener('click', function () { setCurrency(b.getAttribute('data-cur')); basic(); advanced(); }); });
+    document.querySelectorAll('.vc-country').forEach(function (c) { c.addEventListener('change', function () { setCurrency(c.value === 'CA' ? 'CAD' : 'USD'); document.querySelectorAll('.vc-country').forEach(function (o) { o.value = c.value; }); }); });
     var taxTouched = false; var tx = byId('a-tax'); if (tx) tx.addEventListener('change', function () { taxTouched = true; });
     var ac = byId('a-country'); if (ac) ac.addEventListener('change', function () { if (!taxTouched && tx) tx.value = ac.value === 'CA' ? '0.12' : '0.25'; });
-    root.addEventListener('change', function () { setCurrency(); basic(); advanced(); });
+    root.addEventListener('change', function () { basic(); advanced(); });
     if (location.hash === '#advanced') { var t = byId('vc-tab-adv'); if (t) t.click(); }
-    setCurrency();
+    setCurrency('USD');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

@@ -1141,3 +1141,11 @@ main .work-panel{padding-block:2rem 0;background:none}
 .vc-home-card .btn-mist{justify-self:start}
 @media (max-width:980px){.vc-grid{grid-template-columns:1fr}.vc-out{position:static;order:-1}.vc-sources{grid-template-columns:1fr}.vc-home{grid-template-columns:1fr}}
 @media (max-width:560px){.vc-methods{grid-template-columns:1fr}.vc-switch{grid-template-columns:1fr}}
+.vc-curbar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1rem}
+.vc-curbar>span{font-weight:600}
+.vc-cur-toggle{display:inline-flex;padding:4px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);background:#fff}
+.vc-cur-toggle button{font:inherit;font-weight:600;font-size:.98rem;border:0;background:none;color:var(--ink);padding:.5rem 1.1rem;border-radius:999px;cursor:pointer}
+.vc-cur-toggle button small{font-weight:400;opacity:.65;margin-left:.2rem}
+.vc-cur-toggle button.on{background:var(--ink);color:var(--paper)}
+.vc-cur-toggle button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.vc-cur-note{opacity:.65;font-size:.9rem}
