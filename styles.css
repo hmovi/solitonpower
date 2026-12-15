@@ -1149,3 +1149,16 @@ main .work-panel{padding-block:2rem 0;background:none}
 .vc-cur-toggle button.on{background:var(--ink);color:var(--paper)}
 .vc-cur-toggle button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .vc-cur-note{opacity:.65;font-size:.9rem}
+
+/* Header: grouped menus and Calculators button */
+.nav-mega .dd-menu{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nav-links .nav-mega .dd-menu .dd-group{background:var(--mist);border-radius:18px;padding:.4rem .2rem .6rem;grid-row:span 2}
+.nav-links .nav-mega .dd-menu .dd-group>a:not(.dd-sub){font-weight:600}
+.nav-links .nav-mega .dd-menu .dd-group a:hover{background:#fff}
+.nav-links .nav-mega .dd-menu a.dd-sub{font-size:.92rem;padding:.3rem .9rem .3rem 1.6rem;opacity:.85}
+.dd-small{width:280px}
+.nav-links .nav-pill{display:inline-flex;align-items:center;gap:.45rem;border:1.5px solid var(--ink);border-radius:999px;padding:.5rem .6rem .5rem 1rem!important;font-weight:600}
+.nav-calc .dd-btn{margin-left:.15rem}
+.nav-links .nav-pill:hover,.nav-links .nav-pill[aria-current="page"]{background:var(--ink);color:var(--paper)}
+@media (max-width:1180px){.nav-mega .dd-menu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.nav-mega .dd-menu{grid-template-columns:1fr}.nav-links .nav-mega .dd-menu .dd-group{grid-row:auto;background:none;padding:0}.nav-links .nav-pill{border:0;padding:.6rem 1rem!important}}
