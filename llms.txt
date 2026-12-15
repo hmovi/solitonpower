@@ -80,3 +80,4 @@ People looking for a service should contact the company that fits. Soliton Power
 ## Writing
 
 - Articles on trade, operations and business growth: https://medium.com/@HosSoliton
+- [Business Valuation Calculator for US & Canadian Companies](https://www.solitonpower.com/business-valuation-calculator): free, approximate valuation range (basic and advanced), based on BizBuySell, DealStats and Damodaran data. Not a valuation.
