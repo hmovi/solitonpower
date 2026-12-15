@@ -166,6 +166,17 @@ onScrollFx();
     $('mon-boot-name').textContent = d.name;
     $('mon-boot-sm').textContent = 'Connecting';
     $('mon-boot-link').hidden = true; $('mon-boot-link').href = url;
+    if (!(window.SPConsent && SPConsent.has('thirdparty'))) {
+      $('mon-boot-name').textContent = d.name;
+      $('mon-boot-sm').textContent = 'This live preview loads another website, so it needs your permission';
+      $('mon-boot-link').hidden = false; $('mon-boot-link').href = url;
+      let ab = $('mon-allow');
+      if (!ab) { ab = document.createElement('button'); ab.id = 'mon-allow'; ab.type = 'button'; ab.className = 'btn btn-dark'; ab.textContent = 'Allow live previews'; ab.addEventListener('click', () => window.SPConsent && SPConsent.grant('thirdparty')); $('mon-boot-link').before(ab); }
+      ab.hidden = false;
+      fr.onload = null; fr.removeAttribute('src'); bar.style.width = '0';
+      return;
+    }
+    { const ab = $('mon-allow'); if (ab) ab.hidden = true; }
     slow = setTimeout(() => { if (!view.classList.contains('ready')) { $('mon-boot-sm').textContent = 'Taking longer than expected'; $('mon-boot-link').hidden = false; } }, 10000);
     let p = 12; bar.style.width = p + '%'; t0 = Date.now();
     timer = setInterval(() => { p = Math.min(p + (90 - p) * 0.08, 90); bar.style.width = p + '%'; }, 250);
@@ -176,6 +187,7 @@ onScrollFx();
     fit();
     fr.src = url;
   }
+  addEventListener('sp-consent', (e) => { if (e.detail && e.detail.thirdparty && cur >= 0) { const i = cur; cur = -1; show(i); } });
   tabs.forEach((b, i) => b.addEventListener('click', () => { clearInterval(auto); show(i); }));
   const run = () => { if (tabs.length > 1) auto = setInterval(() => { if (!document.hidden) show((cur + 1) % tabs.length); }, 14000); };
   const start = () => { if (started) return; started = true; show(0); if (!reduceMotion) run(); };
@@ -434,7 +446,8 @@ document.querySelectorAll('.nav-dd').forEach((dd) => {
   const nav = document.querySelector('.nav-links');
   if (!nav) return;
   const m = document.cookie.match(/(?:^|;\s*)googtrans=\/[^/]+\/([^;]+)/);
-  const cur = m ? decodeURIComponent(m[1]) : 'en';
+  const consented = !!(window.SPConsent && SPConsent.has('thirdparty'));
+  const cur = (m && consented) ? decodeURIComponent(m[1]) : 'en';
 
   const wrap = document.createElement('div');
   wrap.className = 'lang-pick notranslate';
@@ -454,9 +467,14 @@ document.querySelectorAll('.nav-dd').forEach((dd) => {
       document.cookie = 'googtrans=' + (v || '') + s + exp;
     });
   }
+  function applyLang(v) { setCookie(v === 'en' ? '' : '/en/' + v); location.reload(); }
   sel.addEventListener('change', () => {
-    setCookie(sel.value === 'en' ? '' : '/en/' + sel.value);
-    location.reload();
+    const v = sel.value;
+    if (v === 'en' || (window.SPConsent && SPConsent.has('thirdparty'))) return applyLang(v);
+    sel.value = 'en';
+    const h = (e) => { if (e.detail && e.detail.thirdparty) { removeEventListener('sp-consent', h); setTimeout(() => applyLang(v), 0); } };
+    addEventListener('sp-consent', h);
+    if (window.SPConsent) SPConsent.open('Translation uses Google Translate, which connects your browser to Google. Turn on \u201cThird-party features\u201d to translate this site.');
   });
 
   if (cur === 'en') return;
