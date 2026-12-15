@@ -1171,3 +1171,36 @@ main .work-panel{padding-block:2rem 0;background:none}
 .bp-table th,.bp-table td{text-align:left;vertical-align:top;padding:.7rem .9rem;border-bottom:1px solid var(--line)}
 .bp-table th{background:var(--mist);font-weight:600}
 .bp-table td:first-child{font-weight:500;width:34%}
+
+/* Strategy calculators (market expansion, vertical vs horizontal) */
+.vc-result:empty{display:none}
+.cx-verdict{font-size:clamp(1.6rem,3vw,2.2rem)}
+.cx-pct input{padding-left:1rem;padding-right:2.4rem}
+.cx-suffix{position:absolute;right:1rem;top:50%;transform:translateY(-50%);font-weight:600;opacity:.6}
+.cx-bar{display:grid;gap:.3rem}
+.cx-bar-h{display:flex;justify-content:space-between;font-size:.95rem}
+.cx-track{height:10px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden}
+.cx-track i{display:block;height:100%;background:var(--sand);border-radius:999px}
+.cx-bar small{font-size:.82rem;opacity:.7}
+.cx-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:4px;aspect-ratio:1.6;max-width:22rem;width:100%}
+.cx-c{border-radius:10px;opacity:.35}
+.cx-c.on{opacity:1}
+.cx-g{background:#7fd3b2}.cx-s{background:var(--sand)}.cx-h{background:#e39a8a}
+.cx-dot{position:absolute;width:16px;height:16px;margin:0 0 -8px -8px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 3px var(--ink),0 0 0 5px var(--paper)}
+.cx-axes{display:flex;justify-content:space-between;max-width:22rem;font-size:.8rem;opacity:.7}
+.cx-two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.cx-opt{background:rgba(255,255,255,.08);border-radius:18px;padding:.9rem 1rem;display:grid;gap:.45rem;align-content:start}
+.cx-opt.best{background:var(--sand);color:var(--ink)}
+.cx-opt.best .cx-track{background:rgba(31,31,31,.15)}.cx-opt.best .cx-track i{background:var(--ink)}
+.cx-opt h4{font-size:1rem;margin:0}
+.cx-opt b.big{font-size:1.6rem;line-height:1}
+.cx-opt small{font-size:.82rem;opacity:.78}
+.cx-tests{list-style:none;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.cx-tests li{padding-left:1.6rem;position:relative}
+.cx-tests li::before{position:absolute;left:0;top:0;font-weight:700}
+.cx-tests li.ok::before{content:"\2713";color:#7fd3b2}
+.cx-tests li.no::before{content:"\2715";color:#e39a8a}
+.cx-tests li.mid::before{content:"!";color:var(--sand)}
+@media (max-width:560px){.cx-two{grid-template-columns:1fr}}
+.vc-q[hidden]{display:none}
+.cx-cardsrc{font-size:.85rem;opacity:.7;margin-top:.6rem}
