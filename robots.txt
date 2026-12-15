@@ -25,5 +25,24 @@ User-agent: Applebot-Extended
 Allow: /
 User-agent: Bingbot
 Allow: /
+User-agent: Google-CloudVertexBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: YouBot
+Allow: /
 
+# Plain-text summary for AI assistants: https://www.solitonpower.com/llms.txt
 Sitemap: https://www.solitonpower.com/sitemap.xml

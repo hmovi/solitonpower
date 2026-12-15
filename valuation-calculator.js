@@ -125,7 +125,7 @@
     } else {
       var mk = market(sec, sde, sde - mgr, 0);
       html = '<p class="vc-kicker">Estimated range</p><p class="vc-big">' + money(mk.low) + ' – ' + money(mk.high) + '</p>' +
-        '<p class="vc-mid">Midpoint about <b>' + money(mk.mid) + '</b> · ' + (mk.basis === 'SDE' ? 'owner earnings' : 'EBITDA') + ' of ' + money(mk.base) + ' × ' + x(mk.m) + '</p>' +
+        '<p class="vc-mid">Midpoint about <b>' + money(mk.mid) + '</b> · ' + (mk.basis === 'SDE' ? 'owner earnings' : 'EBITDA') + ' of ' + exact(mk.base) + ' × ' + x(mk.m) + '</p>' +
         '<div class="vc-check"><b>Revenue sense check:</b> ' + money(rc.low) + ' – ' + money(rc.high) + '. ' + compare(mk.mid, rc.mid) + '</div>' +
         '<details class="vc-how"><summary>Show the calculation</summary>' + li([
           'Owner earnings (SDE) = profit before tax ' + exact(profit) + ' + owner pay ' + exact(pay) + ' = ' + exact(sde) + '.'
@@ -168,7 +168,7 @@
     var eqLow = low + cash - debt, eqHigh = high + cash - debt, eqMid = mid + cash - debt;
 
     html = '<p class="vc-kicker">Estimated business value</p><p class="vc-big">' + money(low) + ' – ' + money(high) + '</p>' +
-      '<p class="vc-mid">Midpoint about <b>' + money(mid) + '</b> · ' + (mk.basis === 'SDE' ? 'owner earnings' : 'EBITDA') + ' of ' + money(mk.base) + ' × ' + x(mk.m) + '</p>' +
+      '<p class="vc-mid">Midpoint about <b>' + money(mid) + '</b> · ' + (mk.basis === 'SDE' ? 'owner earnings' : 'EBITDA') + ' of ' + exact(mk.base) + ' × ' + x(mk.m) + '</p>' +
       ((cash || debt) ? '<p class="vc-mid">What you might keep after paying debts and keeping the cash: <b>' + money(eqLow) + ' – ' + money(eqHigh) + '</b></p>' : '') +
       (floorNote ? '<p class="vc-note">' + floorNote + '</p>' : '') +
       '<div class="vc-methods">' +
