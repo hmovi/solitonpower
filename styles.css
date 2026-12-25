@@ -1249,6 +1249,7 @@ main .work-panel{padding-block:2rem 0;background:none}
 @media (min-width:1241px) and (max-width:1320px){.nav-links{gap:0}.nav-links a{padding-inline:.7rem}}
 @media (min-width:901px) and (max-width:1060px){.nav-links>a[href="/"]{display:none}.nav-links a{font-size:.92rem;padding-inline:.4rem}.nav{gap:.75rem}.nav-links .btn{margin-left:.25rem;padding-inline:.8rem}.nav-calc svg:first-child{display:none}.brand b,.brand span{font-size:1.45rem}}
 .nb{white-space:nowrap}
+.media img[src*="hos-consulting"]{object-position:50% 12%}
 main [id]{scroll-margin-top:96px}
 /* ===== Shorter pages, clearer navigation ===== */
 .section{padding-block:clamp(2.5rem,5.5vw,4.5rem)}

@@ -50,6 +50,11 @@
       "source": "/pacificheron",
       "destination": "/companies",
       "permanent": true
+    },
+    {
+      "source": "/small-business-support/invoicing-and-late-payments",
+      "destination": "/small-business-support/invoicing",
+      "permanent": true
     }
   ]
 }
