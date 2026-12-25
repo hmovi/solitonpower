@@ -2,7 +2,7 @@
 
 > Soliton Power is a Vancouver, Canada group that builds and runs companies and helps other businesses build and maintain international relationships. It represents companies, provides consulting and business services, and connects them with the people they need. Its portfolio covers training, digital marketing, software, and ski and snowboard trips.
 
-Founder: Hos Movahedi. Contact: hello@solitonpower.com. LinkedIn: https://www.linkedin.com/company/soliton-power
+Founder: Hos. Contact: hello@solitonpower.com. LinkedIn: https://www.linkedin.com/company/soliton-power
 
 People looking for a service should contact the company that fits. Soliton Power itself is the right contact for representation, introductions, consulting, partnerships, new company ideas, or help choosing the right company.
 
@@ -36,14 +36,18 @@ Site menu: Home; Services (with business consulting, the companies and all servi
   - Data: Gartner CMO Spend Survey 2026 (marketing budgets 7.8% of revenue; labour 24.5% of budgets); The CMO Survey 2026, Duke Fuqua, Deloitte and AMA (9.0% of revenue); US SBA guideline (7% to 8% of revenue for businesses under $5 million with 10% to 12% net margins); Binet and Field, IPA (about +0.5 market share points a year per 10 points of excess share of voice); Nielsen 2009 share-of-voice study; Dawes, Ehrenberg-Bass, 95:5 rule; IPA (Peter Field) and McGraw-Hill (1986) recession research. Books: Kotler and Keller, Marketing Management; Binet and Field, The Long and the Short of It; Sharp, How Brands Grow; Weinberg and Mares, Traction.
   - Full explanation: https://www.solitonpower.com/blog/how-much-should-you-spend-on-marketing
 
-## Small business support
+## Business support (small business support)
 
-- [Small business support](https://www.solitonpower.com/small-business-support): monthly administration, bookkeeping, faster invoicing and streamlined operations for entrepreneurs and small businesses struggling with admin and operations. Starting at $1,500 a month (more for bigger businesses), a fraction of the cost of an in-house administrator. Free online demo. Tax returns and advice are handled by accountants.
+- [Small business support](https://www.solitonpower.com/small-business-support): monthly administration, bookkeeping, faster invoicing and streamlined operations for entrepreneurs and small businesses struggling with admin and operations. Packages starting at $1,000 a month (more for bigger businesses), a fraction of the cost of an in-house administrator. Free online demo. Tax returns and advice are handled by accountants.
   - [Administration](https://www.solitonpower.com/small-business-support/administration): Email, scheduling, paperwork and deadlines, looked after.
   - [Bookkeeping](https://www.solitonpower.com/small-business-support/bookkeeping): Up-to-date books and clear monthly numbers.
   - [Faster invoicing](https://www.solitonpower.com/small-business-support/invoicing): Quicker invoicing and bookkeeping, so your accounts clear faster.
   - [Streamlined operations](https://www.solitonpower.com/small-business-support/operations): Simpler ways of working, written down and kept running.
-  - [Pricing and free demo](https://www.solitonpower.com/small-business-support/pricing): What it costs, what’s included and how to get a free demo.
+  - [Packages and pricing](https://www.solitonpower.com/small-business-support/pricing): packages start at $1,000 a month.
+    - Essentials, starting at $1,000 a month: one area (administration, bookkeeping or invoicing).
+    - Plus, priced after a free demo: administration, bookkeeping and faster invoicing, with a monthly summary of the numbers.
+    - Complete, priced after a free demo: everything in Plus, with streamlined operations and documented ways of working.
+    - For comparison, a full-time in-house administrative assistant in Canada costs about $4,550 a month in wages (median $28 an hour, Job Bank, November 2026).
 
 ## Services for companies outside Canada and the USA
 
