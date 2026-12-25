@@ -47,7 +47,7 @@ if (form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const d = new FormData(form);
-    const subject = encodeURIComponent(`Message for Soliton Management Services from ${d.get("name")}`);
+    const subject = encodeURIComponent(`Message for Soliton Power from ${d.get("name")}`);
     const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('name')}\n${d.get('email')}`);
     document.querySelector('.form-note').textContent = 'Opening your email app with your message ready to send.';
     window.location.href = `mailto:hello@solitonpower.com?subject=${subject}&body=${body}`;
@@ -157,7 +157,7 @@ onScrollFx();
     set('mon-ext', (e) => { e.hidden = soon; });
     clearTimeout(slow); clearInterval(timer);
     if (soon) {
-      $('mon-host').textContent = 'Coming in 2027';
+      $('mon-host').textContent = 'Coming soon';
       $('mon-soon-img').src = d.img;
       $('mon-soon-name').textContent = d.name;
       view.classList.remove('ready'); view.classList.add('is-soon');

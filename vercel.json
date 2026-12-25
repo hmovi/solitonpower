@@ -55,6 +55,16 @@
       "source": "/small-business-support/invoicing-and-late-payments",
       "destination": "/small-business-support/invoicing",
       "permanent": true
+    },
+    {
+      "source": "/soliton-trade-advising",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/soliton-management-services",
+      "destination": "/consulting",
+      "permanent": true
     }
   ]
 }
