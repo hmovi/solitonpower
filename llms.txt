@@ -8,7 +8,7 @@ People looking for a service should contact the company that fits. Soliton Power
 
 ## Pages
 
-Site menu: Home; Services (with business consulting, the companies and all services); Small business support (administration, bookkeeping, invoicing and late payments, operations, pricing); About us (with the blog); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); Contact us.
+Site menu: Home; Services (with business consulting, the companies and all services); Small business support (administration, bookkeeping, invoicing and late payments, operations, pricing); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); About and contact (about us, blog, contact us).
 
 - [Home](https://www.solitonpower.com/): what Soliton Power does, its companies, and examples of content, technical writing, analysis and software work
 - [Companies](https://www.solitonpower.com/companies): overview of all six companies
@@ -38,10 +38,10 @@ Site menu: Home; Services (with business consulting, the companies and all servi
 
 ## Small business support
 
-- [Small business support](https://www.solitonpower.com/small-business-support): monthly administration, bookkeeping, invoicing, late payment follow-up and streamlined operations for entrepreneurs and small businesses earning under $1 million a year. From $1,000 a month, with a free trial agreed on a free 30-minute call. Not a collection agency; tax returns and advice are handled by accountants.
+- [Small business support](https://www.solitonpower.com/small-business-support): monthly administration, bookkeeping, invoicing, late payment support and streamlined operations for entrepreneurs and small businesses earning under $1 million a year. From $1,000 a month, with a free trial agreed on a free 30-minute call. Not a collection agency; tax returns and advice are handled by accountants.
   - [Administration](https://www.solitonpower.com/small-business-support/administration): Email, scheduling, paperwork and deadlines, looked after.
   - [Bookkeeping](https://www.solitonpower.com/small-business-support/bookkeeping): Up-to-date books and clear monthly numbers.
-  - [Invoicing and late payments](https://www.solitonpower.com/small-business-support/invoicing-and-late-payments): Invoices sent on time and followed up until they’re paid.
+  - [Invoicing and late payments](https://www.solitonpower.com/small-business-support/invoicing-and-late-payments): Invoices out on time, reminders set up and follow-ups drafted for you.
   - [Streamlined operations](https://www.solitonpower.com/small-business-support/operations): Simpler ways of working, written down and kept running.
   - [Pricing and free trial](https://www.solitonpower.com/small-business-support/pricing): What it costs, what’s included and how to try it for free.
 

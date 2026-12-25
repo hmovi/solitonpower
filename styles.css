@@ -1211,6 +1211,9 @@ main .work-panel{padding-block:2rem 0;background:none}
 
 /* ===== Small business support ===== */
 .nav-sbs>a{white-space:nowrap}
+/* language choice: a small globe button on desktop, a short row on mobile */
+@media (min-width:901px){.lang-pick{margin-left:.35rem}.lang-pick select{width:2.6rem;height:2.6rem;padding:0;color:transparent;background-image:none}.lang-pick select:hover{background-color:var(--mist)}.lang-pick svg{left:50%;transform:translateX(-50%);opacity:.9}.lang-pick select option{color:#1f1f1f}}
+@media (max-width:900px){.nav-links .lang-pick{align-self:flex-start}.nav-links .lang-pick select{width:9.5rem}}
 .sb-hero .cs-hero-photo .media{aspect-ratio:1}
 .sb-hero .cs-hero-photo .media img{object-position:72% 60%}
 .sb-hero h1{font-size:clamp(2.6rem,5.4vw,4.7rem)}
