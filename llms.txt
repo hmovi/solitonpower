@@ -8,7 +8,7 @@ People looking for a service should contact the company that fits. Soliton Power
 
 ## Pages
 
-Site menu: Home; Services (with business consulting, the companies and all services); About us (with the blog); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); Contact us.
+Site menu: Home; Services (with business consulting, the companies and all services); Small business support (administration, bookkeeping, invoicing and late payments, operations, pricing); About us (with the blog); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); Contact us.
 
 - [Home](https://www.solitonpower.com/): what Soliton Power does, its companies, and examples of content, technical writing, analysis and software work
 - [Companies](https://www.solitonpower.com/companies): overview of all six companies
@@ -35,6 +35,15 @@ Site menu: Home; Services (with business consulting, the companies and all servi
   - Method: basic = industry starting % of revenue (our rounded benchmarks: software 12%; consumer goods, e-commerce, education 10%; travel 8%; health, finance, real estate 7%; professional services, trades, retail 6%; restaurants 5%; manufacturing 4%; wholesale and logistics 3.5%) x stage (new 1.6, growing 1.2, established 1.0, mature leader 0.85) x goal (hold 0.8, steady 1.0, fast 1.35) x competition (0.9 / 1.0 / 1.15) x net-margin factor (0.7 for a loss up to 1.2 above 25%), limited to 1% to 30%. Advanced adds reach and market growth, then blends three of Kotler's budgeting methods: benchmark (40%), objective-and-task (40%: revenue to win = revenue x (growth target + revenue lost each year); new customers = that / revenue per customer; budget = new customers x CAC) and share of voice (20%: budget = target SOV x competitors' spend / (1 - target SOV), target = market share + 0, 5 or 10 points). Affordability check keeps at least a 2% net margin except for a funded launch. Unit economics checks: LTV:CAC at least 3:1 and CAC payback under 12 months (David Skok). Brand/activation split: 60/40 for B2C and 46/54 for B2B (Binet and Field), adjusted -10 points brand for a new business, +5 for a mature leader, -5 for a local consumer business. 70/20/10 test rule.
   - Data: Gartner CMO Spend Survey 2026 (marketing budgets 7.8% of revenue; labour 24.5% of budgets); The CMO Survey 2026, Duke Fuqua, Deloitte and AMA (9.0% of revenue); US SBA guideline (7% to 8% of revenue for businesses under $5 million with 10% to 12% net margins); Binet and Field, IPA (about +0.5 market share points a year per 10 points of excess share of voice); Nielsen 2009 share-of-voice study; Dawes, Ehrenberg-Bass, 95:5 rule; IPA (Peter Field) and McGraw-Hill (1986) recession research. Books: Kotler and Keller, Marketing Management; Binet and Field, The Long and the Short of It; Sharp, How Brands Grow; Weinberg and Mares, Traction.
   - Full explanation: https://www.solitonpower.com/blog/how-much-should-you-spend-on-marketing
+
+## Small business support
+
+- [Small business support](https://www.solitonpower.com/small-business-support): monthly administration, bookkeeping, invoicing, late payment follow-up and streamlined operations for entrepreneurs and small businesses earning under $1 million a year. From $1,000 a month, with a free trial agreed on a free 30-minute call. Not a collection agency; tax returns and advice are handled by accountants.
+  - [Administration](https://www.solitonpower.com/small-business-support/administration): Email, scheduling, paperwork and deadlines, looked after.
+  - [Bookkeeping](https://www.solitonpower.com/small-business-support/bookkeeping): Up-to-date books and clear monthly numbers.
+  - [Invoicing and late payments](https://www.solitonpower.com/small-business-support/invoicing-and-late-payments): Invoices sent on time and followed up until they’re paid.
+  - [Streamlined operations](https://www.solitonpower.com/small-business-support/operations): Simpler ways of working, written down and kept running.
+  - [Pricing and free trial](https://www.solitonpower.com/small-business-support/pricing): What it costs, what’s included and how to try it for free.
 
 ## Services for companies outside Canada and the USA
 
