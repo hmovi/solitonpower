@@ -1242,7 +1242,7 @@ main .work-panel{padding-block:2rem 0;background:none}
 .sb-bar b{display:block;font-size:clamp(1.5rem,2.7vw,2.1rem);letter-spacing:-.03em;line-height:1.2}
 .sb-bar i{display:block;height:26px;border-radius:8px;margin:.7rem 0 .5rem;background:var(--sand)}
 .sb-ours span{color:var(--mist)}
-.sb-ours i{width:22%;background:var(--mist)}
+.sb-ours i{width:33%;background:var(--mist)}
 .sb-bar small,.sb-src{font-size:.95rem;color:rgba(254,253,251,.75)}
 .sb-src{border-top:1px solid rgba(254,253,251,.18);padding-top:1.2rem}
 @media (min-width:901px){.nav-dd>a{white-space:nowrap}}
