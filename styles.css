@@ -1236,11 +1236,15 @@ main .work-panel{padding-block:2rem 0;background:none}
 .sb-act button.btn{border:0;background:none;color:var(--ink);cursor:pointer}
 .sb-act button.btn:hover{background:var(--ink);color:var(--paper)}
 .sb-four .svc h3{margin-top:0}
-.sb-stats{display:grid;gap:2rem}
-.sb-stats div+div{border-top:1px solid rgba(254,253,251,.18);padding-top:2rem}
-.sb-stats dt{font-size:clamp(2.8rem,6vw,4.6rem);font-weight:700;letter-spacing:-.05em;line-height:1;color:var(--mist)}
-.sb-stats dd{margin-top:.7rem;max-width:28em;color:rgba(254,253,251,.8)}
-.sb-stats a{white-space:nowrap}
+.sb-gap{height:clamp(3rem,7vw,5rem)}
+.sb-cmp{display:grid;gap:2rem}
+.sb-bar span{display:block;font-weight:600;color:var(--sand)}
+.sb-bar b{display:block;font-size:clamp(1.5rem,2.7vw,2.1rem);letter-spacing:-.03em;line-height:1.2}
+.sb-bar i{display:block;height:26px;border-radius:8px;margin:.7rem 0 .5rem;background:var(--sand)}
+.sb-ours span{color:var(--mist)}
+.sb-ours i{width:22%;background:var(--mist)}
+.sb-bar small,.sb-src{font-size:.95rem;color:rgba(254,253,251,.75)}
+.sb-src{border-top:1px solid rgba(254,253,251,.18);padding-top:1.2rem}
 @media (min-width:901px){.nav-dd>a{white-space:nowrap}}
 @media (min-width:1241px) and (max-width:1320px){.nav-links{gap:0}.nav-links a{padding-inline:.7rem}}
 @media (min-width:901px) and (max-width:1060px){.nav-links>a[href="/"]{display:none}.nav-links a{font-size:.92rem;padding-inline:.4rem}.nav{gap:.75rem}.nav-links .btn{margin-left:.25rem;padding-inline:.8rem}.nav-calc svg:first-child{display:none}.brand b,.brand span{font-size:1.45rem}}
