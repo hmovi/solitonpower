@@ -12,6 +12,12 @@ if (menuBtn) {
     const open = links.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', open);
   });
+  // Close the menu after choosing a link, including jumps within the same page
+  links.addEventListener('click', (e) => {
+    if (!e.target.closest('a')) return;
+    links.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
 }
 
 // Company switcher (home page)
