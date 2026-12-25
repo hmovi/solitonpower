@@ -8,7 +8,7 @@ People looking for a service should contact the company that fits. Soliton Power
 
 ## Pages
 
-Site menu: Home; Services (with business consulting, the companies and all services); Small business support (administration, bookkeeping, faster invoicing, operations, pricing); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); About and contact (about us, blog, contact us).
+Site menu: Home; Services (with business consulting, the companies and all services); Business support (administration, bookkeeping, faster invoicing, operations, pricing); Calculators (business valuation, market expansion, vertical vs horizontal growth, marketing spend); About (about us, blog, contact us).
 
 - [Home](https://www.solitonpower.com/): what Soliton Power does, its companies, and examples of content, technical writing, analysis and software work
 - [Companies](https://www.solitonpower.com/companies): overview of all six companies
