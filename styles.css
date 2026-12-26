@@ -1369,3 +1369,24 @@ h2{font-size:clamp(1.9rem,3.8vw,3.1rem)}
 .pk-c .btn{width:100%;text-align:center;justify-content:center}
 .cs-fine a{color:inherit}
 @media (max-width:900px){.pk{grid-template-columns:1fr}.pk-for,.pk-p{min-height:0}}
+
+/* Newsletter */
+.nl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:start;padding-bottom:clamp(3rem,7vw,6rem)}
+.nl-list{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;gap:.9rem}
+.nl-list li{padding-top:.9rem;border-top:1.5px solid var(--line)}
+.nl-list b{display:block}
+.nl-card{background:var(--mist);border-radius:28px;padding:clamp(1.4rem,3vw,2.5rem)}
+.nl-card form{display:grid;gap:1.1rem;padding:0;background:none;border-radius:0}
+.nl-card form[hidden],.nl-card [hidden]{display:none}
+.nl-f{display:grid;gap:.4rem;font-weight:600}
+.nl-f small{font-weight:400;opacity:.75}
+.nl-ok{display:grid;grid-template-columns:auto 1fr;gap:.75rem;align-items:start;font-size:.98rem;cursor:pointer}
+.nl-ok input{width:22px;height:22px;padding:0;margin:.1rem 0 0;accent-color:var(--ink)}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.nl-card .form-note{margin:0}.nl-card .form-note.is-bad{color:#9b1c1c;font-weight:600}
+.nl-card button:disabled{opacity:.6;cursor:progress}
+.nl-card input:focus-visible,.nl-card button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nl-fine{font-size:.9rem;opacity:.8}
+#nl-done:focus{outline:none}
+.foot .foot-nl{display:inline-block;margin-top:1.2rem;padding:.65rem 1.2rem;border-radius:999px;background:var(--mist);color:var(--ink);font-weight:600}
+@media (max-width:800px){.nl{grid-template-columns:1fr}.nl-card{order:-1}}

@@ -14,6 +14,7 @@ Site menu: Home; Services (with business consulting, the companies and all servi
 - [Companies](https://www.solitonpower.com/companies): overview of all four companies
 - [About us](https://www.solitonpower.com/about): how the group works and its companies
 - [Contact](https://www.solitonpower.com/contact): partnerships, ideas and general enquiries
+- [Newsletter](https://www.solitonpower.com/newsletter): sign up for email updates on trade, buying and selling businesses, and small business
 
 ## Free tools
 
