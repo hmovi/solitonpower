@@ -3,7 +3,7 @@
 :root{
   --ink:#1f1f1f;
   --sand:#bc9a7e;
-  --sand-deep:#8a6a50;
+  --sand-deep:#7d5f47;
   --mist:#d6f4f5;
   --paper:#fefdfb;
   --line:rgba(31,31,31,.14);
@@ -509,7 +509,7 @@ textarea{min-height:150px;resize:vertical}
 .cc:hover .cc-go b{transform:translateX(5px)}
 
 /* ---------- Company pages ---------- */
-.crumbs{position:relative;z-index:1;display:flex;gap:.6rem;font-size:.95rem;margin-bottom:1.4rem;opacity:.75}
+.crumbs{position:relative;z-index:1;display:flex;gap:.6rem;font-size:.95rem;margin-bottom:1.4rem;opacity:.9}
 .crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .co-hero .tag{position:relative;z-index:1}
 .co-name{position:relative;z-index:1;margin-top:.4rem}
@@ -1390,3 +1390,10 @@ h2{font-size:clamp(1.9rem,3.8vw,3.1rem)}
 #nl-done:focus{outline:none}
 .foot .foot-nl{display:inline-block;margin-top:1.2rem;padding:.65rem 1.2rem;border-radius:999px;background:var(--mist);color:var(--ink);font-weight:600}
 @media (max-width:800px){.nl{grid-template-columns:1fr}.nl-card{order:-1}}
+
+/* Readability: contrast fixes (WCAG AA), 2026-12-26 */
+.bp-head .crumbs{color:rgba(31,31,31,.8);opacity:1}
+.bp-hero figcaption{color:rgba(31,31,31,.75)}
+.cs-price-tag em,.cs-fine-d{color:rgba(31,31,31,.75)}
+.facts small{opacity:1}
+.vc-money .vc-cur{opacity:.8}
